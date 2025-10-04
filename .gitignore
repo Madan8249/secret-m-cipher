@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SECRET-M CIPHER data files (IMPORTANT - DO NOT COMMIT!)
+.secret_memo_cipher_v2
+.secret_memo_cipher_config
+.secret_memo_cipher_audit.log
+*.bak
+*.backup
+
+# Export files
+*_export.csv
+memos_export*.csv
+
+# Test files
+test_*.py
