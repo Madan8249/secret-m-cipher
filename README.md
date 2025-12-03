@@ -74,7 +74,7 @@ pip --version
 
 ```bash
 # Clone the repository
-git clone git@github.com:Madan8249/secret-m-cipher.git
+git clone git@github.com:soren-code/secret-m-cipher.git
 cd secret-m-cipher
 
 # Install dependencies
@@ -94,7 +94,7 @@ pkg update && pkg upgrade
 pkg install python
 
 # Clone and setup
-git clone https://github.com/Madan8249/secret-m-cipher.git
+git clone https://github.com/soren-code/secret-m-cipher.git
 cd secret-m-cipher
 pip install pycryptodome
 
@@ -112,7 +112,7 @@ pip install pycryptodome
 pip install pyotp
 
 # Download script
-wget https://github.com/Madan8249/secret-m-cipher.git
+wget https://github.com/soren-code/secret-m-cipher.git
 
 # Run
 python top_sec_m.py
@@ -574,8 +574,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support & Contact
 
-- 🐛 **Issues:** [GitHub Issues](https://github.com/Madan8249/secret-m-cipher)
-- 💬 **Discussions:** [GitHub Discussions](https://github.com/Madan8249/secret-m-cipher)
+- 🐛 **Issues:** [GitHub Issues](https://github.com/soren-code/secret-m-cipher)
+- 💬 **Discussions:** [GitHub Discussions](https://github.com/soren-code/secret-m-cipher)
 - 📧 **Email:** mmsoren8061@gmail.com
 - 🌐 **Website:** https://mywebsite.com
 
@@ -583,7 +583,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Found SECRET-M CIPHER useful? give it a star! ⭐
 
 Your support helps the project grow and motivates further development.
-[⭐ Star on GitHub](https://github.com/Madan8249/secret-m-cipher)
+[⭐ Star on GitHub](https://github.com/soren-code/secret-m-cipher)
 
 
 
@@ -648,6 +648,6 @@ If you find SECRET-M CIPHER useful:
 
 Made with 🔐, 🛡️, and ❤️ in India
 
-[Report Bug](https://github.com/Madan8249/secret-m-cipher) · [Request Feature](https://github.com/Madan8249/secret-m-cipher) · [Documentation](https://github.com/Madan8249/secret-m-cipher)
+[Report Bug](https://github.com/soren-code/secret-m-cipher) · [Request Feature](https://github.com/soren-code/secret-m-cipher) · [Documentation](https://github.com/soren-code/secret-m-cipher)
 
 </div>
